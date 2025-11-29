@@ -1,0 +1,70 @@
+# ============================
+# Python
+# ============================
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pkl
+*.pickle
+*.log
+
+# Virtual environments
+venv/
+env/
+.venv/
+ENV/
+
+# Jupyter & Kaggle
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+*.nbconvert/
+
+# Kaggle datasets (avoid large local files)
+input/
+working/
+kaggle/working/
+kaggle/input/
+
+# ============================
+# API / Secrets (VERY IMPORTANT)
+# ============================
+# Prevent accidental API key exposure
+.env
+*.env
+apikey.txt
+secrets.json
+config.json
+google_api_key.txt
+OPENAI_API_KEY
+GOOGLE_API_KEY
+
+# ============================
+# Cache & Metadata
+# ============================
+*.cache
+cache/
+.tmp/
+temp/
+tmp/
+
+# ============================
+# OS Files
+# ============================
+.DS_Store
+desktop.ini
+Thumbs.db
+
+# ============================
+# Development Tools
+# ============================
+.vscode/
+.idea/
+*.iml
+
+# ============================
+# Build Files
+# ============================
+build/
+dist/
+*.egg-info/
